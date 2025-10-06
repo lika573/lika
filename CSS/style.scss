@@ -1,0 +1,25 @@
+@use 'global';
+
+
+
+@mixin theme($color : grey){
+    background-color: $color;
+    width: 150px;
+    height: 150px;
+}
+.conat{
+    width: 150px;
+    background-color: global.$first-color;
+    color: global.$text-color;
+}
+
+.div1{
+    @include theme($color : grey)
+}
+.div2{
+   @include theme($color : black)
+}
+
+
+
+
